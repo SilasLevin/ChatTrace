@@ -2,6 +2,14 @@
 
 ChatTrace 用于把主动导入的聊天文本整理为议题、决策、风险和行动任务。结论可回到原文核对，也可设置关键词提醒并导出报告。
 
+## 下载与作品预览
+
+- [下载 Windows 免安装完整包（约 106 MB）](https://github.com/SilasLevin/ChatTrace/raw/refs/heads/main/ChatTrace_Windows_v0.1.0.zip)
+- [查看 v0.1.0 Release](https://github.com/SilasLevin/ChatTrace/releases/tag/v0.1.0)
+- [查看示例行动报告](examples/ChatTrace_示例行动报告.html)
+
+![ChatTrace 作品预览](preview.png)
+
 ## 一、Windows 版
 
 1. 解压 Windows 作品包。
