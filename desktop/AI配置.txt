@@ -1,0 +1,7 @@
+# ChatTrace Windows 版 AI 配置
+# 只在 AI_API_KEY= 后填写自己的 Key，不要分享填写后的文件。
+AI_BASE_URL=https://api.deepseek.com
+AI_API_KEY=
+AI_MODEL=deepseek-flash
+AI_UPSTREAM_TIMEOUT_MS=60000
+RATE_LIMIT_PER_MINUTE=10

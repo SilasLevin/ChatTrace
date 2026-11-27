@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primitive palette: low-glare laboratory neutrals with a pine accent. */
+    --ct-pine-950: oklch(0.27 0.045 175);
+    --ct-pine-850: oklch(0.34 0.06 175);
+    --ct-pine-750: oklch(0.43 0.085 175);
+    --ct-pine-650: oklch(0.51 0.1 175);
+    --ct-pine-150: oklch(0.89 0.035 175);
+    --ct-pine-75: oklch(0.95 0.018 175);
+    --ct-paper: oklch(0.985 0.006 175);
+    --ct-surface: oklch(0.998 0.003 175);
+    --ct-line: oklch(0.88 0.014 175);
+    --ct-muted: oklch(0.49 0.022 175);
+    --ct-amber: oklch(0.58 0.12 65);
+    --ct-amber-soft: oklch(0.95 0.035 80);
+
+    /* Semantic tokens. */
+    --ct-text: var(--ct-pine-950);
+    --ct-text-muted: var(--ct-muted);
+    --ct-page: var(--ct-paper);
+    --ct-panel: var(--ct-surface);
+    --ct-accent: var(--ct-pine-750);
+    --ct-accent-strong: var(--ct-pine-850);
+    --ct-accent-soft: var(--ct-pine-75);
+
+    /* Component tokens. */
+    --ct-button-primary: var(--ct-accent-strong);
+    --ct-button-primary-hover: var(--ct-pine-950);
+    --ct-button-text: var(--ct-surface);
+    --ct-focus: var(--ct-pine-650);
+
+    /* shadcn compatibility tokens. */
+    --background: 150 20% 98%;
+    --foreground: 165 29% 15%;
+    --card: 150 20% 99%;
+    --card-foreground: 165 29% 15%;
+    --popover: 150 20% 99%;
+    --popover-foreground: 165 29% 15%;
+    --primary: 168 34% 23%;
+    --primary-foreground: 150 20% 98%;
+    --secondary: 160 19% 93%;
+    --secondary-foreground: 165 29% 15%;
+    --muted: 160 19% 93%;
+    --muted-foreground: 165 11% 37%;
+    --accent: 160 19% 93%;
+    --accent-foreground: 165 29% 15%;
+    --destructive: 12 70% 42%;
+    --destructive-foreground: 150 20% 98%;
+    --border: 150 13% 85%;
+    --input: 150 13% 85%;
+    --ring: 169 45% 38%;
+    --radius: 0.625rem;
+  }
+
+  * {
+    box-sizing: border-box;
+    border-color: hsl(var(--border));
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: var(--ct-page);
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100dvh;
+    background: var(--ct-page);
+    color: var(--ct-text);
+    font-family: "Noto Sans SC", "Source Han Sans SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button,
+  a,
+  summary,
+  select {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid var(--ct-focus);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--ct-pine-150);
+    color: var(--ct-pine-950);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

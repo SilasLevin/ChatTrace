@@ -1,0 +1,21 @@
+appId: cn.chattrace.desktop
+productName: ChatTrace
+asar: true
+npmRebuild: false
+electronDist: node_modules/electron/dist
+compression: maximum
+directories:
+  output: release-final
+files:
+  - desktop/main.cjs
+  - desktop/aiMiddleware.cjs
+  - desktop/icon.png
+  - dist/**/*
+  - package.json
+  - "!node_modules/**/*"
+win:
+  target:
+    - portable
+  icon: desktop/icon.png
+portable:
+  artifactName: ChatTrace.exe

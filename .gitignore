@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+release/
+release-final/
+*.exe
+.DS_Store
+Thumbs.db
